@@ -724,8 +724,6 @@ export default {
 </script>
 
 <style>
-@import '@fortawesome/fontawesome-free/css/all.min.css';
-
 * {
   margin: 0;
   padding: 0;
